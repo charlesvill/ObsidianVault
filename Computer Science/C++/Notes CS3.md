@@ -49,3 +49,17 @@ graphinc calculator
 	- token class
 		- numbers and operators
 		- these shoud be able to do shunting yard and rpn with these two classes
+
+notes for final project 12/1
+import animate and system and make the graph and plot class
+
+- graph will be given a  vector of points and simply puts it on the screen
+	- screen points is not the same as cartesian points
+- plot is the guy that does everything. will make the vector of points
+	- uses rpn function to apply function to inputs
+	- it will take cartesian points from function x|y to screen space coordinates
+	- whatever your domain for the function, the beginning and end of your domain have to scretch from left most point of the screen to the right most part of the screen respectively. 
+		- if your graph looks different, you did something wrong. for when you zoom in. 
+	- animate will know the domain for th your graph because its tied to zoom command, ie user interface. 
+		- you will have graph info
+	- graph requests from plot to update its points 
